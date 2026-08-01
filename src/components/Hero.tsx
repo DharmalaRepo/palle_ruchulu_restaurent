@@ -1,5 +1,7 @@
 import { useEffect, useState } from 'react';
 import config from '../config';
+import heroTeluguLogo from '../images/image.png';
+import heroSymbol from '../images/symbol.jpg';
 
 function Hero() {
   const { hero } = config;
@@ -26,9 +28,23 @@ function Hero() {
     <section id="hero" className="section hero">
       <div className="hero-copy">
         <small>{hero.eyebrow}</small>
-        <h1 className="hero-title">
-          <img src="/images/palle-ruchulu-logo.svg" alt={hero.title} className="hero-title-svg" />
-        </h1>
+        <div className="hero-title-wrap">
+          <h1 className="hero-title" aria-label={hero.title}>
+            <span className="sr-only">{hero.title}</span>
+            <div className="hero-title-images">
+              <img
+                className="hero-title-image hero-title-image-main"
+                src={heroTeluguLogo}
+                alt=""
+              />
+              <img
+                className="hero-title-image hero-title-image-symbol"
+                src={heroSymbol}
+                alt=""
+              />
+            </div>
+          </h1>
+        </div>
         <p>{hero.description}</p>
         <div className="hero-actions">
           <a className="button-primary" href={hero.primaryAction.href}>{hero.primaryAction.label}</a>
