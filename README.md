@@ -1,4 +1,4 @@
-# Village Hearth Kitchen
+# Palle Ruchulu
 
 A static React website scaffolded with Vite and TypeScript. This project is optimized for modern static hosting and is compatible with Cloudflare Pages free deployment.
 
