@@ -1,36 +1,70 @@
+import { useEffect, useState } from 'react';
+import config from '../config';
+
 function Hero() {
+  const { hero } = config;
+  const [activeCard, setActiveCard] = useState<null | typeof hero.cards[number]>(null);
+
+  useEffect(() => {
+    if (!activeCard) {
+      return undefined;
+    }
+
+    const handleKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') {
+        setActiveCard(null);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [activeCard]);
+
   return (
     <section id="hero" className="section hero">
       <div className="hero-copy">
-        <small>Farm‑fresh ingredients, coastal flavors</small>
-        <h1>Welcome to Sunset Bistro</h1>
-        <p>
-          Discover a modern dining experience with seasonal menus, handcrafted cocktails, and a warm atmosphere made for every occasion.
-        </p>
+        <small>{hero.eyebrow}</small>
+        <h1>{hero.title}</h1>
+        <p>{hero.description}</p>
         <div className="hero-actions">
-          <a className="button-primary" href="#menu">View Menu</a>
-          <a className="button-secondary" href="#contact">Reserve a Table</a>
+          <a className="button-primary" href={hero.primaryAction.href}>{hero.primaryAction.label}</a>
+          <a className="button-secondary" href={hero.secondaryAction.href}>{hero.secondaryAction.label}</a>
         </div>
       </div>
       <div className="hero-visual">
-        <div className="card">
-          <img src="https://images.unsplash.com/photo-1504674900247-0877df9cc836?auto=format&fit=crop&w=800&q=80" alt="Restaurant interior" />
-          <h3>Coastal dining space</h3>
-          <p>Light-filled seating with a relaxed, modern design.</p>
-        </div>
-        <div className="card-grid">
-          <div className="card">
-            <img src="https://images.unsplash.com/photo-1528605248644-14dd04022da1?auto=format&fit=crop&w=800&q=80" alt="Plated entree" />
-            <h3>Signature dishes</h3>
-            <p>Creative flavors crafted from locally sourced produce.</p>
-          </div>
-          <div className="card">
-            <img src="https://images.unsplash.com/photo-1498654896293-37aacf113fd9?auto=format&fit=crop&w=800&q=80" alt="Cocktail" />
-            <h3>Seasonal cocktails</h3>
-            <p>Refreshing drinks created to complement the menu.</p>
-          </div>
-        </div>
+        {hero.cards.map((card) => (
+          <button
+            key={card.title}
+            type="button"
+            className="card hero-card"
+            onClick={() => setActiveCard(card)}
+          >
+            <img src={card.image} alt={card.alt} />
+            <h3>{card.title}</h3>
+            <p>{card.description}</p>
+          </button>
+        ))}
       </div>
+
+      {activeCard ? (
+        <div className="image-modal" role="dialog" aria-modal="true" aria-labelledby="image-modal-title">
+          <div className="image-modal-backdrop" onClick={() => setActiveCard(null)} />
+          <div className="image-modal-content">
+            <button
+              type="button"
+              className="modal-close"
+              aria-label="Close image preview"
+              onClick={() => setActiveCard(null)}
+            >
+              ×
+            </button>
+            <h3 id="image-modal-title">{activeCard.title}</h3>
+            <img src={activeCard.image} alt={activeCard.alt} />
+          </div>
+        </div>
+      ) : null}
     </section>
   );
 }

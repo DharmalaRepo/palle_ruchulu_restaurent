@@ -1,17 +1,23 @@
-# Sunset Bistro
+# Village Hearth Kitchen
 
 A static React website scaffolded with Vite and TypeScript. This project is optimized for modern static hosting and is compatible with Cloudflare Pages free deployment.
 
 ## Architecture
 
 - `src/main.tsx`: application entry point
-- `src/App.tsx`: top-level layout and page composition
+- `src/App.tsx`: top-level layout, page composition, and runtime configuration setup
 - `src/components/*`: reusable UI sections
   - `Header` / `Footer`
   - `Hero`, `Specials`, `About`, `Menu`, `Testimonials`, `Contact`
-- `src/styles.css`: global styling and responsive layout
+- `src/site-config.json`: centralized content and menu configuration for easy updates
+- `src/config.ts`: typed configuration wrapper for the app
+- `src/styles.css`: village-inspired styling and responsive layout
 - `vite.config.ts`: Vite build configuration
 - `tsconfig.json`: TypeScript configuration
+
+## Configuration
+
+All website text, navigation, menu items, contact details, rates, and media references are defined in `src/site-config.json`. Edit that file to update titles, subtitles, section content, menu prices, address, and map links without changing component code.
 
 ## Local development
 
@@ -67,13 +73,3 @@ git remote add origin <your-repo-url>
 git branch -M main
 git push -u origin main
 ```
-
-## Notes on LLMs
-
-For generating code, planning architecture, and getting implementation guidance, modern LLMs like OpenAI's GPT-4 or GPT-4.1 are strong choices. If you want the best possible outcome:
-
-- Use a capable model with good code understanding and ability to reason about architecture.
-- A paid subscription may be required for access to the latest high-performance models.
-- For a free alternative, many providers offer lower-tier or trial access.
-
-If you want, I can also help you extend this website with additional pages, navigation, a CMS, or mobile-first improvements.

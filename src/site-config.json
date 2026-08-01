@@ -1,0 +1,150 @@
+{
+  "site": {
+    "title": "Palle Ruchulu",
+    "subtitle": "Fresh Indian combos, biryani & tandoori favorites",
+    "description": "A village-style kitchen serving rich rice combos, biryani meals, and authentic Indian flavors made fresh to order.",
+    "copyright": "© 2026 Palle Ruchulu. Crafted with React and Vite."
+  },
+  "nav": [
+    { "label": "Home", "href": "#hero" },
+    { "label": "Combos", "href": "#specials" },
+    { "label": "Menu", "href": "#menu" },
+    { "label": "About", "href": "#about" },
+    { "label": "Contact", "href": "#contact" }
+  ],
+  "hero": {
+    "eyebrow": "Pure flavors from the heart of the village",
+    "title": "Palle Ruchulu",
+    "description": "Choose from signature Bagara rice sets, biryani favorites, and tandoori starters prepared fresh and delivered hot.",
+    "primaryAction": { "label": "View Menu", "href": "#menu" },
+    "secondaryAction": { "label": "Order Now", "href": "#contact" },
+    "cards": [
+      {
+        "image": "/images/combo_menu.jpeg",
+        "alt": "Signature combo meal",
+        "title": "Signature Combo Meals",
+        "description": "Bagara rice paired with curry, curd, and pachipulusu for a complete meal."
+      },
+      {
+        "image": "/images/menu2.jpeg",
+        "alt": "Biryani and tandoori favorites",
+        "title": "Biryani & Tandoori",
+        "description": "Classic biryani, crispy starters, and tandoori specials that bring bold flavor to every plate."
+      }
+    ]
+  },
+  "specials": {
+    "title": "Today’s Combo Specials",
+    "description": "Enjoy our best-selling Bagara rice combos and meal kits, built for sharing or a hearty solo feast.",
+    "items": [
+      {
+        "title": "Chicken Curry Combo",
+        "description": "Bagara rice with chicken curry, pachipulusu, and curd.",
+        "price": "₹139"
+      },
+      {
+        "title": "Chicken Fry Combo",
+        "description": "Bagara rice with crispy chicken fry, pachipulusu, and curd.",
+        "price": "₹149"
+      },
+      {
+        "title": "Mutton Curry Combo",
+        "description": "Bagara rice with rich mutton curry, pachipulusu, and curd.",
+        "price": "₹179"
+      },
+      {
+        "title": "Veg Feast Combo",
+        "description": "Bagara rice with veg fry, dal curry, veg curry, sambar, pachipulusu, and curd.",
+        "price": "₹349"
+      }
+    ]
+  },
+  "about": {
+    "title": "About Our Kitchen",
+    "description": "Village-style kitchen focused on hearty rice combos, biryanis, and authentic Indian comfort food.",
+    "details": [
+      "Our kitchen combines rich spices, fresh ingredients, and quick delivery to make every meal feel special.",
+      "From Bagara rice combos to tandoori favorites, every dish is made for satisfying home dining."
+    ],
+    "imageAlt": "Menu and combo meals",
+    "imageUrl": "/images/menu2.jpeg"
+  },
+  "menu": {
+    "title": "Menu Favorites",
+    "description": "A curated selection of popular dishes from our combo and biryani menu.",
+    "categories": ["Veg", "Non-Veg", "Seafood", "Tandoori", "Starters", "Sharing"],
+    "items": [
+      {
+        "name": "Veg Manchurian",
+        "description": "Crispy vegetable dumplings tossed in a tangy sauce.",
+        "price": "₹149",
+        "tags": ["Veg", "Starters"]
+      },
+      {
+        "name": "Chicken 65",
+        "description": "Spicy, deep-fried chicken bites with a bold chili coating.",
+        "price": "₹149",
+        "tags": ["Non-Veg", "Starters"]
+      },
+      {
+        "name": "Half Tandoori Chicken",
+        "description": "Juicy half chicken marinated with tandoori spices and charred to perfection.",
+        "price": "₹199",
+        "tags": ["Non-Veg", "Tandoori"]
+      },
+      {
+        "name": "Paneer Tikka",
+        "description": "Grilled paneer cubes in a smoky, spiced marinade.",
+        "price": "₹219",
+        "tags": ["Veg", "Tandoori", "Starters"]
+      },
+      {
+        "name": "Mutton Rogan Josh",
+        "description": "Slow-cooked mutton in a rich, aromatic curry.",
+        "price": "₹249",
+        "tags": ["Non-Veg", "Starters"]
+      },
+      {
+        "name": "Prawn 65",
+        "description": "Crispy prawns tossed in a spicy, tangy batter.",
+        "price": "₹299",
+        "tags": ["Non-Veg", "Seafood", "Starters"]
+      },
+      {
+        "name": "Apollo Fish",
+        "description": "Tandoori-style fish with a spicy, flavorful crust.",
+        "price": "₹349",
+        "tags": ["Non-Veg", "Seafood", "Tandoori"]
+      },
+      {
+        "name": "Prawn Fry (Full)",
+        "description": "Full portion of spicy fried prawns, perfect for sharing.",
+        "price": "₹350",
+        "tags": ["Non-Veg", "Seafood", "Sharing"]
+      }
+    ]
+  },
+  "testimonials": {
+    "title": "What Guests Say",
+    "description": "Our guests love the hearty combos, bold spices, and speedy home delivery.",
+    "items": [
+      {
+        "name": "Aditi",
+        "quote": "The food arrived piping hot and tasted just like a restaurant meal. Truly delicious."
+      },
+      {
+        "name": "Rohan",
+        "quote": "The combo meals are perfect for when I want a full, satisfying dinner at home."
+      }
+    ]
+  },
+  "contact": {
+    "title": "Reserve or Reach Out",
+    "description": "Place your order or send us a message for special meals.",
+    "intro": "Our kitchen is ready to serve fresh meals daily with warm packaging and fast delivery.",
+    "address": "road 5, Budha Nagar, Sai Residency, Mallikarjuna Nagar, Buddha Nagar, Hyderabad, Telangana 500098",
+    "hours": "Open daily from 12:00 PM to 10:00 PM",
+    "mapUrl": "https://maps.app.goo.gl/fxj1o3bq7T2Qc7qs9",
+    "mapLabel": "View on map"
+  }
+}

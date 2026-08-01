@@ -1,9 +1,11 @@
+import config from '../config';
+
 function Footer() {
   return (
     <footer className="footer">
       <div className="footer-inner">
         <div>
-          <p>© 2026 Sunset Bistro. Crafted with React and Vite.</p>
+          <p>{config.site.copyright}</p>
         </div>
         <div>
           <a href="#hero">Back to top</a>

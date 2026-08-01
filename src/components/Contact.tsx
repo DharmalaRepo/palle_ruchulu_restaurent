@@ -1,32 +1,38 @@
+import config from '../config';
+
 function Contact() {
+  const { contact } = config;
+
   return (
     <section id="contact" className="section">
       <div className="section-heading">
-        <h2>Reserve or Reach Out</h2>
-        <p>Book your table or send us a message for private events and inquiries.</p>
+        <h2>{contact.title}</h2>
+        <p>{contact.description}</p>
       </div>
       <div className="contact-grid">
         <div>
+          <p>{contact.intro}</p>
+          <p>{contact.hours}</p>
           <p>
-            Sunset Bistro is open daily for lunch and dinner. We welcome walk-ins when seats are available, but reservations are encouraged for busy evenings.
+            <strong>Address:</strong> {contact.address}
           </p>
           <p>
-            Address: 12 Marina Drive, Coastal City
+            <strong>Phone:</strong> <a href={`tel:${contact.phone}`}>{contact.phone}</a>
           </p>
           <p>
-            Phone: +91 98765 43210
+            <strong>Email:</strong> <a href={`mailto:${contact.email}`}>{contact.email}</a>
           </p>
           <p>
-            Email: hello@sunsetbistro.example
+            <a className="map-link" href={contact.mapUrl} target="_blank" rel="noreferrer">
+              {contact.mapLabel}
+            </a>
           </p>
         </div>
         <div className="contact-card">
           <h3>Visit Us</h3>
           <p>
-            Stop by to enjoy a thoughtful menu built around seasonal ingredients, local wines, and handmade desserts.
-          </p>
-          <p>
-            Please contact us with any dietary requirements or special requests.
+            We’re proud to share village-style hospitality with every guest. Let us know if you need
+            assistance with dietary requests or event planning.
           </p>
         </div>
       </div>
