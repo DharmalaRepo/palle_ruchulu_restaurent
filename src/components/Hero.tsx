@@ -26,7 +26,9 @@ function Hero() {
     <section id="hero" className="section hero">
       <div className="hero-copy">
         <small>{hero.eyebrow}</small>
-        <h1>{hero.title}</h1>
+        <h1 className="hero-title">
+          <img src="/images/palle-ruchulu-logo.svg" alt={hero.title} className="hero-title-svg" />
+        </h1>
         <p>{hero.description}</p>
         <div className="hero-actions">
           <a className="button-primary" href={hero.primaryAction.href}>{hero.primaryAction.label}</a>

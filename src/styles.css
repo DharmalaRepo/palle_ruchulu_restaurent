@@ -167,6 +167,13 @@ main {
   font-family: 'Georgia', serif;
 }
 
+.hero-title-svg {
+  max-width: min(28rem, 100%);
+  height: auto;
+  display: block;
+  margin-bottom: 1rem;
+}
+
 .hero-copy p {
   margin: 0 0 1.75rem;
   color: #405a42;
@@ -504,6 +511,25 @@ main {
     flex-direction: column;
     align-items: flex-start;
   }
+}
+
+@font-face {
+  font-family: 'Dhurjati';
+  src: url('https://raw.githubusercontent.com/google/fonts/main/ofl/dhurjati/Dhurjati-Regular.ttf') format('truetype');
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+.dhurjati {
+  font-family: 'Dhurjati', 'Noto Sans Telugu', serif;
+  /* Dhurjati is a display face; emulate bold weight visually */
+  font-weight: 700;
+  -webkit-text-stroke: 3px #fff; /* white outline like the banner */
+  text-shadow: 0 6px 12px rgba(0,0,0,0.35);
+  color: #123e22; /* deep green similar to banner */
+  display: inline-block;
+  letter-spacing: 0.01em;
 }
 
 @media (max-width: 640px) {
