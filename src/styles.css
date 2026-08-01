@@ -200,7 +200,7 @@ main {
   display:block;
   height:auto;
   width:auto;
-  max-height: 12rem; /* visual height on large screens */
+  max-height: clamp(10rem, 20vw, 24rem); /* visual height grows with viewport */
   max-width: 100%;
   object-fit:contain;
   vertical-align: middle;
@@ -208,14 +208,15 @@ main {
 
 .hero-title-image-main{
   flex: 1 1 auto;
-  max-height: 12rem;
-  max-width: 60%;
+  /* allow the main image to occupy more horizontal space on larger screens */
+  max-height: clamp(12rem, 26vw, 28rem);
+  max-width: 72%;
 }
 
 .hero-title-image-symbol{
   flex: 0 0 auto;
-  max-height: 12rem;
-  max-width: 12rem;
+  max-height: clamp(8rem, 14vw, 16rem);
+  max-width: clamp(6rem, 16vw, 14rem);
 }
 
 /* Copy/body text */
