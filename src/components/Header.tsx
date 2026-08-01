@@ -17,6 +17,8 @@ function Header() {
     return () => window.removeEventListener('keydown', handleKeyDown);
   }, [isBannerOpen]);
 
+  const isTeluguTitle = /[\u0C00-\u0C7F]/.test(config.site.title);
+
   return (
     <header className="site-nav">
       <div className="brand">
@@ -30,7 +32,7 @@ function Header() {
           onKeyDown={(e) => { if ((e as any).key === 'Enter') setIsBannerOpen(true); }}
           tabIndex={0}
         />
-        <div className="site-title">{config.site.title}</div>
+        <div className={`site-title ${isTeluguTitle ? 'dhurjati' : ''}`}>{config.site.title}</div>
       </div>
       <nav>
         <ul className="nav-links">

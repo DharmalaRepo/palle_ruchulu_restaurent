@@ -13,8 +13,8 @@
     { "label": "Contact", "href": "#contact" }
   ],
   "hero": {
-    "eyebrow": "Pure flavors from the heart of the village",
-    "title": "Palle Ruchulu",
+    "eyebrow": "Palle Ruchulu - Pure flavors from the heart of the village",
+    "title": "పల్లె రుచులు ",
     "description": "Choose from signature Bagara rice sets, biryani favorites, and tandoori starters prepared fresh and delivered hot.",
     "primaryAction": { "label": "View Menu", "href": "#menu" },
     "secondaryAction": { "label": "Order Now", "href": "#contact" },
@@ -144,8 +144,8 @@
     "intro": "Our kitchen is ready to serve fresh meals daily with warm packaging and fast delivery.",
     "address": "road 5, Budha Nagar, Sai Residency, Mallikarjuna Nagar, Buddha Nagar, Hyderabad, Telangana 500098",
     "hours": "Open daily from 12:00 PM to 10:00 PM",
-    "phone": "+91 91000 12345",
-    "email": "hello@palleruchulu.com",
+    "phone": "+91 9848000269",
+    "email": "palleruchulu269@gamil.com",
     "mapUrl": "https://maps.app.goo.gl/fxj1o3bq7T2Qc7qs9",
     "mapLabel": "View on map"
   }
