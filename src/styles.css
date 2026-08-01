@@ -254,20 +254,18 @@ main {
   font-weight: 700;
 }
 
-/* Layout on larger screens: hero visual to the right */
-@media (min-width: 900px) {
-  .hero {
-    grid-template-columns: 1fr 420px;
-    gap: 3rem;
-    align-items: center;
-    padding: 5rem 0;
-  }
+/* Keep hero stacked in rows across all screen sizes (hero content above the visual/cards) */
+.hero {
+  grid-template-columns: 1fr; /* force single-column layout so hero content stacks above cards */
+  gap: 2rem;
+  padding: 4.5rem 0;
+}
 
-  .hero-visual {
-    display:flex;
-    flex-direction:column;
-    gap:1rem;
-  }
+/* Slight spacing for the visual/cards section below the hero copy */
+.hero-visual {
+  margin-top: 1.5rem;
+  display: grid;
+  gap: 1rem;
 }
 
 /* Responsive scaling so both images keep same height and stay side-by-side */
