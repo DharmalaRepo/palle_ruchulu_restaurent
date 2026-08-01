@@ -33,6 +33,11 @@ function Hero() {
             <span className="sr-only">{hero.title}</span>
             <div className="hero-title-images">
               <img
+                className="hero-title-image hero-title-image-symbol"
+                src={heroSymbol}
+                alt=""
+              />
+              <img
                 className="hero-title-image hero-title-image-main"
                 src={heroTeluguLogo}
                 alt=""

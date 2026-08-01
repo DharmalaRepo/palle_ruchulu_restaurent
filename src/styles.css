@@ -111,6 +111,22 @@ main {
   .site-banner {
     height: 36px;
   }
+  .hero-title-images{
+    flex-direction: column;
+    align-items:center;
+    gap:0.5rem;
+
+  }
+
+  .hero-title-image-main{
+    width:100%;
+    max-width:18rem;
+  }
+
+  .hero-title-image-symbol{
+    width:45%;
+    max-width:6rem;
+  }
 }
 
 .site-title {
@@ -179,87 +195,44 @@ main {
   gap: 1rem;
 }
 
-.hero-title-images {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.75rem;
-  flex-wrap: nowrap;
-  justify-content: flex-start;
-  width: 100%;
+.hero-copy {
+    max-width: 900px;
+    width: 100%;
+    overflow: hidden;
 }
 
-.hero-title-image {
-  display: block;
-  height: auto;
-  width: auto;
-  max-width: 100%;
-  max-height: 12rem;
-  object-fit: contain;
+.hero-title-wrap {
+    width: 100%;
 }
 
-.hero-title-image-main {
-  flex: 1 1 65%;
-  max-width: clamp(18rem, 55vw, 36rem);
+.hero-title-images{
+    display:flex;
+    align-items:center;
+    width:100%;
+    gap:0.5rem;
 }
 
+.hero-title-image{
+    display:block;
+    height:110px;      /* SAME HEIGHT */
+    width:auto;         /* Preserve aspect ratio */
+    object-fit:contain;
+    flex:none;
+}
+
+.hero-title-image-main{
+    height:110px;
+    width:auto;
+}
+
+.hero-title-image-symbol{
+    height:110px;
+    width:auto;
+}
+
+.hero-title-image-main,
 .hero-title-image-symbol {
-  flex: 0 0 auto;
-  max-height: 12rem;
-  max-width: clamp(7rem, 20vw, 12rem);
-}
-
-@media (max-width: 900px) {
-  .hero-title-images {
-    gap: 0.65rem;
-  }
-
-  .hero-title-image,
-  .hero-title-image-symbol {
-    max-height: 10rem;
-  }
-
-  .hero-title-image-main {
-    max-width: clamp(16rem, 50vw, 30rem);
-  }
-
-  .hero-title-image-symbol {
-    max-width: clamp(6rem, 16vw, 10rem);
-  }
-}
-
-@media (max-width: 700px) {
-  .hero-title-images {
-    gap: 0.5rem;
-  }
-
-  .hero-title-image,
-  .hero-title-image-symbol {
-    max-height: 8rem;
-  }
-
-  .hero-title-image-main {
-    flex: 1 1 70%;
-    max-width: clamp(14rem, 58vw, 24rem);
-  }
-
-  .hero-title-image-symbol {
-    max-width: clamp(5rem, 14vw, 8.5rem);
-  }
-}
-
-@media (max-width: 520px) {
-  .hero-title-image,
-  .hero-title-image-symbol {
-    max-height: 6.5rem;
-  }
-
-  .hero-title-image-main {
-    max-width: clamp(12rem, 50vw, 20rem);
-  }
-
-  .hero-title-image-symbol {
-    max-width: clamp(4.5rem, 12vw, 7rem);
-  }
+    min-width: 0;
 }
 
 .sr-only {
