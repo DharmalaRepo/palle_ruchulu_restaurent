@@ -183,26 +183,27 @@ main {
   display: inline-flex;
   align-items: center;
   gap: 0.75rem;
-  flex-wrap: wrap;
+  flex-wrap: nowrap;
   justify-content: flex-start;
+  width: 100%;
 }
 
 .hero-title-image {
   display: block;
-  height: 12rem;
+  height: clamp(6rem, 10vw, 12rem);
   width: auto;
   max-width: 100%;
   object-fit: contain;
 }
 
 .hero-title-image-main {
-  max-width: 36rem;
+  max-width: clamp(18rem, 55vw, 36rem);
 }
 
 .hero-title-image-symbol {
-  height: 12rem;
+  height: clamp(6rem, 10vw, 12rem);
   width: auto;
-  max-width: 12rem;
+  max-width: clamp(7rem, 20vw, 12rem);
 }
 
 @media (max-width: 700px) {
@@ -212,15 +213,15 @@ main {
 
   .hero-title-image,
   .hero-title-image-symbol {
-    height: 7rem;
+    height: clamp(5rem, 8vw, 9rem);
   }
 
   .hero-title-image-main {
-    max-width: 100%;
+    max-width: clamp(14rem, 65vw, 24rem);
   }
 
   .hero-title-image-symbol {
-    max-width: 9rem;
+    max-width: clamp(5rem, 15vw, 9rem);
   }
 }
 
