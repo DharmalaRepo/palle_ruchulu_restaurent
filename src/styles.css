@@ -182,24 +182,23 @@ main {
 .hero-title-images {
   display: inline-flex;
   align-items: center;
-  gap: 0.75rem;
 }
 
 .hero-title-image {
   display: block;
-  height: 10rem;
+  height: 12rem;
   width: auto;
   max-width: 100%;
   object-fit: contain;
 }
 
 .hero-title-image-main {
-  max-width: 24rem;
+  max-width: 36rem;
 }
 
 .hero-title-image-symbol {
-  height: 10rem;
-  width: auto;
+  height: 12rem;
+  width: 36rem;
 }
 
 .sr-only {
